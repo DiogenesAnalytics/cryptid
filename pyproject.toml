@@ -5,9 +5,12 @@ description = "Cryptographic primitives and identity management for Python appli
 authors = [
   { name = "Diogenes Analytics", email = "diogenesanalytics@gmail.com" }
 ]
-license = "Proprietary"
+license = "LicenseRef-Proprietary"
 readme = "README.md"
-requires-python = ">=3.9,<3.13"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "pyrage>=1.4.0,<2.0.0"
+]
 homepage = "https://github.com/DiogenesAnalytics/cryptid"
 repository = "https://github.com/DiogenesAnalytics/cryptid"
 classifiers = [
@@ -36,6 +39,7 @@ mypy = ">=0.930"
 nox = ">=2023.4.22"
 nox-poetry = ">=1.0.3"
 pep8-naming = ">=0.12.1"
+pyrage-stubs = "^1.4.0"
 pytest = ">=6.2.5"
 pyupgrade = ">=2.29.1"
 typeguard = ">=2.13.3"
